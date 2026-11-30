@@ -1,0 +1,41 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# PyCharm
+.idea/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+
+# Python build files
+build/
+dist/
+*.egg-info/
+
+# Log files
+*.log
+
+# Environment variables
+.env
+
+# Model files (optional)
+# Uncomment if you don't want to upload trained models
+# *.pkl
+
+# Output images (optional)
+# Uncomment if you don't want to upload generated charts
+# output/
