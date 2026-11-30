@@ -43,4 +43,4 @@ python retail_analysis.py
 
 ## Author
 
-**Guna Varasu**
+**Shanjhai**
